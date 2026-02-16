@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "secretdecoderring-mcp": {
+      "command": "python",
+      "args": ["run_secretdecoderring_mcp.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

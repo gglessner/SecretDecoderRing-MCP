@@ -1,0 +1,14 @@
+# SecretDecoderRing-MCP - Required Dependencies
+
+# Core MCP framework
+mcp[cli]>=1.0.0
+
+# Cryptographic library (required by all encryption modules)
+pycryptodome>=3.10.0
+
+# Twofish block cipher (enables Twofish module)
+twofish>=0.3.0
+
+# Optional: Argon2 key derivation (enables Argon2_ChaCha20 module)
+# Install for Argon2-based password encryption support
+argon2-cffi>=21.0.0
